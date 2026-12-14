@@ -1,0 +1,30 @@
+*{
+    border: 0px;
+    padding: 0px;
+    margin: 0px;
+    border: 0px;
+    list-style: none;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+:root{
+
+    /* Colors */
+    --color--golden-yellow: #F5BE32;
+    --color--light-honey: #F3D382;
+
+    /* Size */
+    --font-size-h1:60px;
+    --font-size-h2:40px;
+    --font-size-h3:35px;
+    --font-size-h4:25px;
+    --font-size-h5:16px;
+    --font-size-caption: 20px;
+
+    /* Font Family */
+
+    --font-title: "Cinzel", serif;
+    --font-caption: "Great Vibes", cursive;
+    --font-description: "DM Sans", sans-serif;
+}
