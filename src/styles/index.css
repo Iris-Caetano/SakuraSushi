@@ -1,0 +1,37 @@
+@import url(./global.css);
+
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 23px;
+    background: transparent;
+    position: relative;
+    z-index: 2;
+}
+
+.menu-list{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 36px;
+    font-family: var(--font-title);
+}
+
+.button-reservation{
+    display: flex;
+    align-items: center;
+    gap: 29px;
+    border: 1px solid var(--color--golden-yellow);
+    padding: 12px 10px;
+
+    box-shadow:
+        0 0 5px #F5BE32,
+        0 0 12px rgba(245, 190, 50, 0.5),
+        0 0 25px rgba(245, 190, 50, 0.3);
+}
+
+.button-reservation a{
+    font-family: var(--font-title);
+    color: var(--color--golden-yellow);
+}
