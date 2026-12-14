@@ -13,6 +13,8 @@
     /* Colors */
     --color--golden-yellow: #F5BE32;
     --color--light-honey: #F3D382;
+    --color--white:#fff;
+    --color--black: #000;
 
     /* Size */
     --font-size-h1:60px;
