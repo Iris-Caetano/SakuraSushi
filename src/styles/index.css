@@ -1,5 +1,9 @@
 @import url(./global.css);
 
+body{
+    background-color: var(--color--soft-black);
+}
+
 header{
     display: flex;
     justify-content: space-around;
@@ -104,3 +108,99 @@ h1{
     width: 50px;
     border-radius:10px;
 }
+
+.section-special{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding-top: 98px;
+    padding-bottom: 100px;
+}
+
+.container-description{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 21px;
+    flex-direction: column;
+    padding-bottom: 49px;
+    text-align: center;
+}
+
+.card-description p{
+    color: var(--color--white);
+    font-family: var(--font-caption);
+    letter-spacing: 10px;
+}
+
+.card-description h2{
+    color: var(--color--light-honey);
+    font-family: var(--font-title);
+    font-size: var(--font-size-h2);
+}
+
+.description-special{
+    color: var(--color--white);
+    font-family: var(--font-description);
+    width: 388px;
+}
+
+.container-cards{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow:
+        0 0 12px rgba(245, 190, 50, 0.322),
+        0 0 25px rgba(245, 190, 50, 0.3);
+}
+
+.product-card{
+    background-color: var(--color--dark-charcoal);
+}
+
+.product-cardBlack{
+    background-color: var(--color--soft-black);
+}
+.product-content{
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    padding:40px 30px;
+    width: 380px;
+}
+
+.product-content h3{
+    color: var(--color--light-honey);
+    font-family: var(--font-title);
+    font-size: var(--font-size-h4);
+}
+
+.product-content p{
+    font-family: var(--font-description);
+    color: var(--color--white);
+}
+
+.btn_special{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px 11px;
+    gap: 9px;
+    border: 1px solid var(--color--golden-yellow);
+    width: 190px;
+}
+
+.btn_special a{
+    font-family: var(--font-title);
+    color: var(--color--golden-yellow);
+    
+}
+
+.btn-line{
+    width: 50px;
+    border-top: 1px solid var(--color--golden-yellow);
+}
+
+
+
