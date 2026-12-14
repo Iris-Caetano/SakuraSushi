@@ -140,7 +140,7 @@ h1{
     font-size: var(--font-size-h2);
 }
 
-.description-special{
+.container-description p{
     color: var(--color--white);
     font-family: var(--font-description);
     width: 388px;
