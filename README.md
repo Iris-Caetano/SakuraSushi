@@ -63,4 +63,4 @@ Este projeto é de uso educacional.
 
 Feito por **Iris Caetano**
 
-- GitHub: [@seu-usuario](https://github.com/Iris-Caetano)
+- GitHub: [@Iris-Caetano](https://github.com/Iris-Caetano)
