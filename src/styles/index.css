@@ -348,3 +348,65 @@ h1{
     width: 60px;
     border-bottom: 1px solid var(--color--golden-yellow);
 }
+
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding-top: 100px;
+    padding-bottom: 65px;
+    gap: 30px;
+    background-image: url(../assets/images/footer.svg);
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+}
+
+footer h2{
+    font-family: var(--font-title);
+    font-size: var(--font-size-h2);
+    color: var(--color--light-honey);
+}
+
+.contact-info{
+    display: flex;
+    gap: 130px;
+}
+
+.card-localization{
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    width: 247px;
+}
+
+.card-localization p{
+    color: var(--color--white);
+    font-family: var(--font-description);
+}
+
+.btn-reservation{
+    background-color: var(--color--golden-yellow);
+    color: var(--color--black);
+    padding: 13px 10px;
+    font-family: var(--font-title);
+}
+
+.container-contacts{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.card-contacts a{
+    color: var(--color--white);
+    font-family: var(--font-title);
+    font-size: var(--font-size-caption);
+}
+
+.card-contacts{
+    border-bottom: 1px solid var(--color--golden-yellow);
+    
+}
